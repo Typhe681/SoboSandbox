@@ -2,9 +2,9 @@
   "format_version": 1,
   "id": "sobosandbox",
   "name": "SoboSandbox",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "game_versions": [
-    "1.3.11"
+    "1.3.17"
   ],
   "install_layout": "user-data-styles",
   "payload_root": "sobosandbox",
