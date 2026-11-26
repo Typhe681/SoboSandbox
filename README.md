@@ -4,7 +4,7 @@ A [Sobosuba](https://store.steampowered.com/app/1946560/sobosuba) mod which adds
 - prevents gameover
 - locks achievements + scores
 
-Tested on Sobosuba v1.3.11
+Tested on Sobosuba v1.3.17
 
 Optional dependency: [SoboModSettings](https://github.com/Typhe681/SoboModSettings)
 
